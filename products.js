@@ -4,7 +4,6 @@ window.GB_PRODUCTS = [
 {id:2,name:"Moulin électrique à café",category:"Électroménager & cuisine",price:10,currency:"USD",description:"Moud rapidement le café et d'autres ingrédients secs compatibles.",image:"assets/moulin.jpg"},
 {id:3,name:"Distributeur automatique de dentifrice",category:"Salle de bain & rangement",price:13,currency:"USD",description:"Aide à doser le dentifrice et à garder les brosses à dents rangées.",image:"assets/distributeur.jpg"},
 {id:4,name:"Hachoir manuel portable 2 L",category:"Électroménager & cuisine",price:10,currency:"USD",description:"Hache les légumes, oignons et autres aliments en quelques gestes.",image:"assets/hachoir.jpg"},
-
 {id:6,name:"Briquet rechargeable",category:"Maison & accessoires",price:5,currency:"USD",description:"Briquet à long manche pratique pour allumer une cuisinière ou une bougie.",image:"assets/briquet.jpg"},
 {id:7,name:"Fer à lisser double plaque",category:"Beauté & soins",price:14,currency:"USD",description:"Permet de lisser et coiffer les cheveux pour une finition soignée.",image:"assets/lisseur.jpg"},
 {id:8,name:"Kit complet d'adaptateurs",category:"Informatique & électronique",price:5,currency:"USD",description:"Kit compact d'adaptateurs et de connecteurs pour appareils compatibles.",image:"assets/adaptateurs.jpg"},
