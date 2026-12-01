@@ -1,6 +1,15 @@
 /* Catalogue GB BUSINESS — images stockées dans assets/. */
 window.GB_PRODUCTS = [
   {
+    "id": 1796142362233,
+    "name": "Canapé gonflable rond moderne",
+    "category": "Maison & accessoires",
+    "price": 30,
+    "currency": "USD",
+    "description": "Apportez une touche de confort et de modernité à votre intérieur avec ce canapé gonflable rond. Idéal pour la maison, la chambre ou le salon, il offre un espace agréable pour se détendre, lire ou regarder la télévision. Léger, pratique et facile à installer, il peut être dégonflé et rangé facilement lorsqu'il n'est pas utilisé.",
+    "image": "assets/canape-gonflable-rond-moderne-1796142362233.jpg"
+  },
+  {
     "id": 1796142272100,
     "name": "Aiguiseur manuel professionnel portable à 3 étapes",
     "category": "Électroménager & cuisine",
