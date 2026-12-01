@@ -1,6 +1,15 @@
 /* Catalogue GB BUSINESS — images stockées dans assets/. */
 window.GB_PRODUCTS = [
   {
+    "id": 1796142272100,
+    "name": "Aiguiseur manuel professionnel portable à 3 étapes",
+    "category": "Électroménager & cuisine",
+    "price": 4,
+    "currency": "USD",
+    "description": "Gardez vos couteaux toujours bien aiguisés grâce à cet aiguiseur manuel pratique à 3 étapes. Il permet d'affûter, de restaurer et de perfectionner le tranchant de vos couteaux de cuisine en quelques gestes simples. Compact, facile à utiliser et à ranger, il est idéal pour un usage quotidien à la maison.",
+    "image": "assets/aiguiseur-manuel-professionnel-portable-a-3-etapes-1796142272100.jpg"
+  },
+  {
     "id": 1796142013248,
     "name": "Pistolet de massage sans fil à 6 vitesses",
     "category": "Beauté & soins",
