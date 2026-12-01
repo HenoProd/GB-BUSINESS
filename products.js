@@ -1,6 +1,15 @@
 /* Catalogue GB BUSINESS — images stockées dans assets/. */
 window.GB_PRODUCTS = [
   {
+    "id": 1796141865037,
+    "name": "Gobelet thermos portable en acier avec 3 couvercles",
+    "category": "Maison & accessoires",
+    "price": 8,
+    "currency": "USD",
+    "description": "Profitez de vos boissons préférées partout avec ce gobelet thermos portable en acier. Pratique et résistant, il est conçu pour aider à conserver la température de vos boissons chaudes ou froides. Livré avec trois couvercles pour une utilisation polyvalente, il est idéal à la maison, au bureau, en voyage ou en déplacement.",
+    "image": "assets/gobelet-thermos-portable-en-acier-avec-3-couvercles-1796141865037.jpg"
+  },
+  {
     "id": 1796141761616,
     "name": "Mini machine de scellage des aliments",
     "category": "Électroménager & cuisine",
