@@ -1,6 +1,15 @@
 /* Catalogue GB BUSINESS — images stockées dans assets/. */
 window.GB_PRODUCTS = [
   {
+    "id": 1796142668900,
+    "name": "Machine manuelle à samoussas en plastique",
+    "category": "Électroménager & cuisine",
+    "price": 5,
+    "currency": "USD",
+    "description": "Préparez facilement de délicieux samoussas faits maison grâce à cette machine manuelle pratique. Elle permet de plier et de façonner rapidement vos feuilles de pâte pour obtenir des samoussas bien formés et réguliers. Facile à utiliser, légère et simple à nettoyer, elle est idéale pour la cuisine familiale et la préparation de petites collations.",
+    "image": "assets/machine-manuelle-a-samoussas-en-plastique-1796142668900.jpg"
+  },
+  {
     "id": 1796142548381,
     "name": "Lampe moderne à intensité variable pour dessous de meuble",
     "category": "Maison & accessoires",
