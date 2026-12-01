@@ -1,6 +1,15 @@
 /* Catalogue GB BUSINESS — images stockées dans assets/. */
 window.GB_PRODUCTS = [
   {
+    "id": 1796142013248,
+    "name": "Pistolet de massage sans fil à 6 vitesses",
+    "category": "Beauté & soins",
+    "price": 13,
+    "currency": "USD",
+    "description": "Profitez d'un massage relaxant à domicile grâce à ce pistolet de massage musculaire sans fil. Doté de 6 niveaux de vitesse, il permet d'adapter l'intensité du massage selon vos besoins. Idéal pour détendre les muscles, soulager les tensions et favoriser la relaxation après une longue journée ou une séance de sport. Portable, rechargeable et facile à utiliser, il vous accompagne partout.",
+    "image": "assets/pistolet-de-massage-sans-fil-a-6-vitesses-1796142013248.jpg"
+  },
+  {
     "id": 1796141865037,
     "name": "Gobelet thermos portable en acier avec 3 couvercles",
     "category": "Maison & accessoires",
