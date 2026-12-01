@@ -1,7 +1,7 @@
 const crypto = require('crypto');
 
 const OWNER = 'HenoProd';
-const REPO = 'GB-BUSINESS-';
+const REPO = 'GB-BUSINESS';
 const API = 'https://api.github.com';
 const SESSION_SECRET = process.env.ADMIN_SESSION_SECRET || '';
 const GITHUB_TOKEN = process.env.GITHUB_TOKEN || '';
