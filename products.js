@@ -1,6 +1,15 @@
 /* Catalogue GB BUSINESS — images stockées dans assets/. */
 window.GB_PRODUCTS = [
   {
+    "id": 1796141497953,
+    "name": "Humidificateur d’air portable",
+    "category": "Maison & accessoires",
+    "price": 10,
+    "currency": "USD",
+    "description": "Profitez d’un air plus agréable grâce à cet humidificateur d’air portable. Compact et facile à transporter, il diffuse une fine brume pour aider à maintenir une bonne humidité dans votre environnement. Idéal pour la chambre, le bureau ou le salon. Son design pratique lui permet de s’intégrer facilement dans tous les espaces.",
+    "image": "assets/logo.jpg"
+  },
+  {
     "id": 1796141420987,
     "name": "Mini plaque chauffante électrique",
     "category": "Électroménager & cuisine",
