@@ -1,6 +1,15 @@
 /* Catalogue GB BUSINESS — images stockées dans assets/. */
 window.GB_PRODUCTS = [
   {
+    "id": 1796140979005,
+    "name": "Chargeur mural multiport PD et USB pour Android et Apple",
+    "category": "Informatique & électronique",
+    "price": 8,
+    "currency": "USD",
+    "description": "Chargeur pratique et polyvalent, conçu pour recharger plusieurs appareils compatibles grâce à ses ports USB et PD. Idéal pour les téléphones Android et Apple, il offre une solution de recharge simple et pratique à la maison, au bureau ou en voyage. Compact et facile à transporter, il vous accompagne partout.",
+    "image": "assets/chargeur-mural-multiport-pd-et-usb-pour-android-et-apple-1796140979005.jpg"
+  },
+  {
     "id": 1796140823601,
     "name": "rechaud a gaz de camping portable",
     "category": "Électroménager & cuisine",
