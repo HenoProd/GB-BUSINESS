@@ -1,6 +1,15 @@
 /* Catalogue GB BUSINESS — images stockées dans assets/. */
 window.GB_PRODUCTS = [
   {
+    "id": 1796141761616,
+    "name": "Mini machine de scellage des aliments",
+    "category": "Électroménager & cuisine",
+    "price": 13,
+    "currency": "USD",
+    "description": "Conservez la fraîcheur de vos aliments plus longtemps grâce à cette mini machine de scellage pratique et facile à utiliser. Elle permet de refermer hermétiquement les sachets alimentaires afin de protéger leur contenu contre l’air, l’humidité et la poussière. Compacte et légère, elle est idéale pour la cuisine et le rangement quotidien des aliments.",
+    "image": "assets/mini-machine-de-scellage-des-aliments-1796141761616.jpg"
+  },
+  {
     "id": 1796141497953,
     "name": "Humidificateur d’air portable",
     "category": "Maison & accessoires",
