@@ -88,7 +88,7 @@ window.GB_PRODUCTS = [
     "price": 10,
     "currency": "USD",
     "description": "Profitez d’un air plus agréable grâce à cet humidificateur d’air portable. Compact et facile à transporter, il diffuse une fine brume pour aider à maintenir une bonne humidité dans votre environnement. Idéal pour la chambre, le bureau ou le salon. Son design pratique lui permet de s’intégrer facilement dans tous les espaces.",
-    "image": "assets/logo.jpg"
+    "image": "assets/IMG-20261129-WA0051(1).jpg"
   },
   {
     "id": 1796141420987,
@@ -241,7 +241,7 @@ window.GB_PRODUCTS = [
     "price": 10000,
     "currency": "CDF",
     "description": "Support avec lentille grossissante pour profiter plus confortablement des vidéos sur téléphone.",
-    "image": "assets/amplificateur_2.jpg"
+    "image": "assets/amplificateur.jpg"
   },
   {
     "id": 12,
@@ -250,7 +250,7 @@ window.GB_PRODUCTS = [
     "price": 13,
     "currency": "USD",
     "description": "Gardez votre espace frais et agréable grâce à ce petit ventilateur USB. Compact, léger et pratique, il diffuse un air rafraichissant et convient parfaitement au bureau, à la maison.",
-    "image": "assets/ventilateur.jpg"
+    "image": "assets/vaporisateur.jpg"
   },
   {
     "id": 13,
