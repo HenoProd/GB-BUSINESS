@@ -1,6 +1,15 @@
 /* Catalogue GB BUSINESS — images stockées dans assets/. */
 window.GB_PRODUCTS = [
   {
+    "id": 1796140823601,
+    "name": "rechaud a gaz de camping portable",
+    "category": "Électroménager & cuisine",
+    "price": 25,
+    "currency": "USD",
+    "description": "Pratique, compact et facile à transporter, ce réchaud à gaz portable est idéal pour cuisiner en plein air, au camping, en voyage ou à la maison. Il fonctionne au butane et permet de préparer rapidement vos repas grâce à sa flamme réglable. Facile à utiliser et à ranger, il est parfait pour vos déplacements et vos activités en extérieur.",
+    "image": "assets/rechaud-a-gaz-de-camping-portable-1796140823601.jpg"
+  },
+  {
     "id": 1796140423831,
     "name": "lampe murale intelligente à dégradé rechargeable",
     "category": "Maison & accessoires",
