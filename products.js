@@ -1,6 +1,15 @@
 /* Catalogue GB BUSINESS — images stockées dans assets/. */
 window.GB_PRODUCTS = [
   {
+    "id": 1796141347490,
+    "name": "Extracteur de jus électrique",
+    "category": "Électroménager & cuisine",
+    "price": 90,
+    "currency": "USD",
+    "description": "Préparez facilement des jus frais et naturels à la maison grâce à cet extracteur de jus électrique. Idéal pour extraire le jus de vos fruits et légumes tout en profitant de boissons savoureuses et riches en fraîcheur. Facile à utiliser et pratique au quotidien, il vous accompagne pour une alimentation plus saine.",
+    "image": "assets/extracteur-de-jus-electrique-1796141347490.jpg"
+  },
+  {
     "id": 1796141152177,
     "name": "Plaque de cuisson électrique à 2 foyers en fer",
     "category": "Électroménager & cuisine",
