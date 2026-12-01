@@ -1,6 +1,15 @@
 /* Catalogue GB BUSINESS — images stockées dans assets/. */
 window.GB_PRODUCTS = [
   {
+    "id": 1796142750071,
+    "name": "Gobelet isotherme en acier inoxydable",
+    "category": "Maison & accessoires",
+    "price": 13,
+    "currency": "USD",
+    "description": "Profitez de vos boissons préférées à la température idéale grâce à ce gobelet isotherme en acier inoxydable. Conçu pour conserver vos boissons chaudes ou froides plus longtemps, il est pratique, résistant et facile à transporter. Idéal pour le bureau, la maison, les voyages ou les déplacements quotidiens.",
+    "image": "assets/gobelet-isotherme-en-acier-inoxydable-1796142750071.jpg"
+  },
+  {
     "id": 1796142668900,
     "name": "Machine manuelle à samoussas en plastique",
     "category": "Électroménager & cuisine",
