@@ -1,6 +1,15 @@
 /* Catalogue GB BUSINESS — images stockées dans assets/. */
 window.GB_PRODUCTS = [
   {
+    "id": 1796141152177,
+    "name": "Plaque de cuisson électrique à 2 foyers en fer",
+    "category": "Électroménager & cuisine",
+    "price": 28,
+    "currency": "USD",
+    "description": "Pratique et facile à utiliser, cette plaque de cuisson électrique dispose de deux foyers permettant de préparer plusieurs repas simultanément. Idéale pour la maison, les petits espaces, les chambres ou les bureaux. Sa surface en fer assure une utilisation pratique au quotidien. Une excellente solution pour cuisiner rapidement sans utiliser de gaz.",
+    "image": "assets/plaque-de-cuisson-electrique-a-2-foyers-en-fer-1796141152177.jpg"
+  },
+  {
     "id": 1796140979005,
     "name": "Chargeur mural multiport PD et USB pour Android et Apple",
     "category": "Informatique & électronique",
