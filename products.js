@@ -1,6 +1,15 @@
 /* Catalogue GB BUSINESS — images stockées dans assets/. */
 window.GB_PRODUCTS = [
   {
+    "id": 1796142548381,
+    "name": "Lampe moderne à intensité variable pour dessous de meuble",
+    "category": "Maison & accessoires",
+    "price": 20000,
+    "currency": "CDF",
+    "description": "Illuminez facilement votre cuisine, vos placards ou vos espaces de rangement avec cette lampe moderne à intensité réglable. Fonctionnant à piles et équipée d'une télécommande, elle permet d'allumer, d'éteindre et d'ajuster la luminosité à distance selon vos besoins. Pratique, économique et facile à installer, elle apporte un éclairage supplémentaire sans encombrer votre espace.",
+    "image": "assets/lampe-moderne-a-intensite-variable-pour-dessous-de-meuble-1796142548381.jpg"
+  },
+  {
     "id": 1796142429330,
     "name": "Appareil de beauté multifonctionnel pour le visage et le cou",
     "category": "Beauté & soins",
