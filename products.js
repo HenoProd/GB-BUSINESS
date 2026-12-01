@@ -259,7 +259,7 @@ window.GB_PRODUCTS = [
     "price": 7,
     "currency": "USD",
     "description": "Prenez soin de vos pieds à la maison grâce à ce kit de pédicure pratique et complet. il permet d'éliminer les peaux mortes.",
-    "image": "assets/kit pedicure.jpg"
+    "image": "assets/kit de pedicure.jpg"
   },
   {
     "id": 14,
