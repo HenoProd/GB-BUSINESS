@@ -1,6 +1,15 @@
 /* Catalogue GB BUSINESS — images stockées dans assets/. */
 window.GB_PRODUCTS = [
   {
+    "id": 1796142429330,
+    "name": "Appareil de beauté multifonctionnel pour le visage et le cou",
+    "category": "Beauté & soins",
+    "price": 13,
+    "currency": "USD",
+    "description": "Prenez soin de votre peau à domicile grâce à cet appareil de beauté multifonctionnel. Conçu pour le massage du visage et du cou, il aide à détendre la peau, à améliorer le confort cutané et à compléter votre routine quotidienne de beauté. Pratique et facile à utiliser, il est idéal pour prendre soin de votre peau et profiter d'un moment de relaxation.",
+    "image": "assets/appareil-de-beaute-multifonctionnel-pour-le-visage-et-le-cou-1796142429330.jpg"
+  },
+  {
     "id": 1796142362233,
     "name": "Canapé gonflable rond moderne",
     "category": "Maison & accessoires",
