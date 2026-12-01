@@ -1,6 +1,15 @@
 /* Catalogue GB BUSINESS — images stockées dans assets/. */
 window.GB_PRODUCTS = [
   {
+    "id": 1796141420987,
+    "name": "Mini plaque chauffante électrique",
+    "category": "Électroménager & cuisine",
+    "price": 13,
+    "currency": "USD",
+    "description": "Compacte, pratique et facile à utiliser, cette mini plaque chauffante électrique est idéale pour réchauffer vos repas, préparer du thé, du café ou de petits plats. Peu encombrante, elle convient parfaitement aux petites cuisines, chambres, bureaux et déplacements.",
+    "image": "assets/mini-plaque-chauffante-electrique-1796141420987.jpg"
+  },
+  {
     "id": 1796141347490,
     "name": "Extracteur de jus électrique",
     "category": "Électroménager & cuisine",
