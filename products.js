@@ -1,6 +1,15 @@
 /* Catalogue GB BUSINESS — images stockées dans assets/. */
 window.GB_PRODUCTS = [
   {
+    "id": 1796140423831,
+    "name": "lampe murale intelligente à dégradé rechargeable",
+    "category": "Maison & accessoires",
+    "price": 7,
+    "currency": "USD",
+    "description": "lampe murale intelligente a degrade rechargeable avec capture de mouvement",
+    "image": "assets/lampe-murale-intelligente-a-degrade-rechargeable-1796140423831.jpg"
+  },
+  {
     "id": 1796139901522,
     "name": "Diffuseur d’ aromes intelligent",
     "category": "Électroménager & cuisine",
